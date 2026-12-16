@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Iron Clad Clothing Co. — Wear Your Identity</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Iron Clad Clothing Co. — premium streetwear. Wear your confidence. Own your identity.">
+<link rel="icon" href="img/logo.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,400&family=Manrope:wght@400;500;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- custom round cursor + hover price tooltip (desktop only) -->
+<div id="cr"><i></i></div><div id="cd"></div><div id="tip"></div>
+
+<!-- HEADER -->
+<header id="hd">
+ <div class="w hb">
+  <!-- STORE LOGO (file: img/logo.png) -->
+  <a class="lg" href="#/"><img data-logo src="img/logo.png" alt="Iron Clad Clothing Co." width="46" height="46"><span>IRON CLAD</span></a>
+  <nav class="nv" id="nv"></nav>
+  <div class="hr">
+   <button class="ic" id="snd" data-a="snd" aria-label="Toggle sound">Sound on</button>
+   <a class="ic" href="#/cart" id="cb" aria-label="Cart"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 8h14l-1 12H6L5 8Z"/><path d="M9 8a3 3 0 0 1 6 0"/></svg><span class="cn" id="cc" hidden>0</span></a>
+   <button class="ic mb" data-a="menu" aria-label="Menu"><svg width="22" height="22" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+ </div>
+</header>
+
+<!-- PAGES are drawn here by script.js -->
+<main id="app"></main>
+
+<!-- FOOTER (drawn by script.js) -->
+<footer id="ft"></footer>
+
+<!-- QUICK-LOOK POPUP (opens when a rail item is clicked) -->
+<div id="modal" hidden>
+ <div class="pcard" role="dialog" aria-modal="true" aria-labelledby="mn">
+  <button id="x" data-a="mclose" aria-label="Close">×</button>
+  <div class="views" id="views"></div>
+  <div class="tabs" id="mtabs"></div>
+  <div class="info">
+   <small class="mu" id="mb"></small>
+   <h2 id="mn"></h2>
+   <div class="pr" id="mp"></div>
+   <p id="md"></p>
+   <ul class="ml" id="ml"></ul>
+   <div class="sz" id="msz"></div>
+   <button class="btn ol" data-a="madd">Add to cart</button>
+   <a id="mfull" class="mu sm" data-a="mclose">View full details →</a>
+  </div>
+ </div>
+</div>
+
+<div id="toast"></div>
+
+<!-- All settings, products and image paths live in script.js (top of the file) -->
+<script src="script.js"></script>
+</body>
+</html>
